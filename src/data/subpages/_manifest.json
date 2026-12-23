@@ -1,0 +1,378 @@
+{
+  "tooth-gems": {
+    "kind": "treatment",
+    "title": "Tooth Gems in Kharadi, Pune | Halo32 Dentistry",
+    "description": "Add sparkle to your smile with tooth gems in Kharadi, Pune. Dental-grade bonding, no drilling, done in about 30 minutes. Book at Halo32 Dentistry.",
+    "templateId": "5178",
+    "htmlLen": 44827,
+    "cssLen": 93341
+  },
+  "sports-guard": {
+    "kind": "treatment",
+    "title": "Custom Sports Guard in Kharadi, Pune | Halo32",
+    "description": "Custom sports mouth guard in Kharadi, Pune, made from a 3D scan and matched to your sport. Just two short visits. Protect your teeth with Halo32.",
+    "templateId": "5134",
+    "htmlLen": 42346,
+    "cssLen": 93138
+  },
+  "prf-therapy-for-gums": {
+    "kind": "treatment",
+    "title": "PRF Therapy for Gums in Kharadi, Pune | Halo32",
+    "description": "PRF therapy in Kharadi, Pune uses a healing matrix made from your own blood to support gum, graft and implant procedures. Ask about it at Halo32.",
+    "templateId": "5106",
+    "htmlLen": 47825,
+    "cssLen": 96254
+  },
+  "low-level-laser-therapy-for-gums": {
+    "kind": "treatment",
+    "title": "Low Level Laser Therapy for Gums in Kharadi | Halo32",
+    "description": "Painless, no-downtime laser therapy for gums in Kharadi, Pune. Supports healing after scaling, gum surgery and implants. Book at Halo32 Dentistry.",
+    "templateId": "5065",
+    "htmlLen": 40070,
+    "cssLen": 88923
+  },
+  "grafting-flap-surgery": {
+    "kind": "treatment",
+    "title": "Gum Grafting & Flap Surgery in Kharadi, Pune | Halo32",
+    "description": "Gum grafting and flap surgery in Kharadi, Pune for advanced gum disease, recession and bone loss, planned with 3D imaging. Book a gum assessment.",
+    "templateId": "5032",
+    "htmlLen": 44741,
+    "cssLen": 93154
+  },
+  "scaling-and-root-planing": {
+    "kind": "treatment",
+    "title": "Gum Disease Treatment & Deep Cleaning in Kharadi | Halo32",
+    "description": "Gum disease treatment in Kharadi, Pune. Scaling and root planing deep-cleans tartar below the gum line, usually over two visits. Book at Halo32.",
+    "templateId": "4712",
+    "htmlLen": 43903,
+    "cssLen": 93150
+  },
+  "pediatric-dentistry": {
+    "kind": "treatment",
+    "title": "Kids Dentist in Kharadi, Pune | Pediatric Dental Care",
+    "description": "Kids dentist in Kharadi, Pune for gentle pediatric dental care from the first tooth to the teens: check-ups, sealants, fillings and early braces checks.",
+    "templateId": "4293",
+    "htmlLen": 50103,
+    "cssLen": 99413
+  },
+  "laser-tmj-pain-therapy": {
+    "kind": "treatment",
+    "title": "TMJ Treatment for Jaw Pain in Kharadi, Pune | Halo32",
+    "description": "Jaw pain or clicking? Laser TMJ therapy in Kharadi, Pune eases inflammation and muscle tension with no surgery, injections or downtime. Book at Halo32.",
+    "templateId": "4236",
+    "htmlLen": 45688,
+    "cssLen": 96236
+  },
+  "laser-assisted-tooth-removal": {
+    "kind": "treatment",
+    "title": "Laser Tooth Extraction in Kharadi, Pune | Halo32 Dentistry",
+    "description": "Laser-assisted tooth extraction in Kharadi, Pune for less force and less tissue trauma, with PRF or bone graft where needed. Book a consult at Halo32.",
+    "templateId": "4210",
+    "htmlLen": 43203,
+    "cssLen": 93034
+  },
+  "laser-biopsy": {
+    "kind": "treatment",
+    "title": "Laser Oral Biopsy in Kharadi, Pune | Halo32 Dentistry",
+    "description": "Laser oral biopsy in Kharadi, Pune for suspicious patches or lesions. Minimal bleeding, usually no stitches, done in one visit. Book at Halo32.",
+    "templateId": "4094",
+    "htmlLen": 42471,
+    "cssLen": 93109
+  },
+  "tongue-tie-treatment": {
+    "kind": "treatment",
+    "title": "Tongue-Tie Treatment in Kharadi, Pune | Laser | Halo32",
+    "description": "Laser tongue-tie release in Kharadi, Pune for babies, children and adults. Minimal bleeding, usually no stitches, in 10 to 20 minutes. Book at Halo32.",
+    "templateId": "4030",
+    "htmlLen": 43591,
+    "cssLen": 93108
+  },
+  "laser-frenectomy": {
+    "kind": "treatment",
+    "title": "Lip Tie & Laser Frenectomy in Kharadi, Pune | Halo32",
+    "description": "Laser frenectomy in Kharadi, Pune releases a tight lip tie or frenum in one 15 to 30 minute visit, usually without stitches. Book at Halo32.",
+    "templateId": "3980",
+    "htmlLen": 42322,
+    "cssLen": 93111
+  },
+  "implant-overdenture": {
+    "kind": "treatment",
+    "title": "Implant-Supported Dentures in Kharadi, Pune | Halo32",
+    "description": "Implant-supported dentures in Kharadi, Pune: a removable denture that clips onto 2 to 4 implants for a stable fit. Book an implant consultation at Halo32.",
+    "templateId": "3032",
+    "htmlLen": 44714,
+    "cssLen": 96061
+  },
+  "all-on-6-dental-implants": {
+    "kind": "treatment",
+    "title": "All-on-6 Dental Implants in Kharadi, Pune | Halo32",
+    "description": "All-on-6 dental implants in Kharadi, Pune: fixed full-arch teeth on six implants, placed with a 3D-planned guide. Same-day temporary teeth in most cases.",
+    "templateId": "3015",
+    "htmlLen": 41289,
+    "cssLen": 88833
+  },
+  "all-on-4-dental-implants": {
+    "kind": "treatment",
+    "title": "All-on-4 Dental Implants in Kharadi, Pune | Halo32",
+    "description": "All-on-4 dental implants in Kharadi, Pune: fixed full-arch teeth on four implants, planned with 3D CBCT. Temporary teeth the same day in most cases.",
+    "templateId": "2994",
+    "htmlLen": 44393,
+    "cssLen": 95961
+  },
+  "digital-guided-implant": {
+    "kind": "treatment",
+    "title": "Guided Dental Implant Surgery in Kharadi, Pune | Halo32",
+    "description": "Guided dental implants in Kharadi, Pune, planned in 3D with CBCT and placed through a custom surgical guide for precise positioning. Book at Halo32.",
+    "templateId": "2974",
+    "htmlLen": 44959,
+    "cssLen": 95966
+  },
+  "single-dental-implant": {
+    "kind": "treatment",
+    "title": "Dental Implants in Kharadi, Pune | Single Tooth | Halo32",
+    "description": "Replace a missing tooth with a dental implant in Kharadi, Pune: titanium implant and custom crown, 3D-planned with guided placement. Book at Halo32.",
+    "templateId": "2951",
+    "htmlLen": 46554,
+    "cssLen": 96260
+  },
+  "lingual-braces": {
+    "kind": "treatment",
+    "title": "Lingual Braces in Kharadi, Pune | Invisible Braces | Halo32",
+    "description": "Lingual braces in Kharadi, Pune: invisible braces fixed behind your teeth, with brackets custom-made for each tooth. Book an orthodontic consult at Halo32.",
+    "templateId": "2935",
+    "htmlLen": 45637,
+    "cssLen": 93384
+  },
+  "metal-braces": {
+    "kind": "treatment",
+    "title": "Metal Braces in Kharadi, Pune | Halo32 Dentistry",
+    "description": "Metal braces in Kharadi, Pune, planned with 3D scans and digital X-rays. Durable, stain-resistant brackets for reliable results. Book a consult at Halo32.",
+    "templateId": "2917",
+    "htmlLen": 44096,
+    "cssLen": 91837
+  },
+  "ceramic-braces": {
+    "kind": "treatment",
+    "title": "Ceramic Braces in Kharadi, Pune | Clear Braces | Halo32",
+    "description": "Ceramic braces in Kharadi, Pune: tooth-coloured clear braces that are far less visible than metal, planned with 3D scans. Book a braces consult at Halo32.",
+    "templateId": "2897",
+    "htmlLen": 45089,
+    "cssLen": 93316
+  },
+  "clear-aligners-including-invisalign": {
+    "kind": "treatment",
+    "title": "Invisalign & Clear Aligners in Kharadi, Pune | Halo32",
+    "description": "Clear aligners and Invisalign in Kharadi, Pune, planned from a 3D scan with a digital preview of your result. No impressions. Book at Halo32.",
+    "templateId": "2870",
+    "htmlLen": 50842,
+    "cssLen": 102358
+  },
+  "laser-gum-depigmentation": {
+    "kind": "treatment",
+    "title": "Laser Gum Depigmentation in Kharadi, Pune | Halo32",
+    "description": "Lighten dark gums with laser gum depigmentation (gum bleaching) in Kharadi, Pune. One visit, no scalpel or stitches, results in 2 to 4 weeks.",
+    "templateId": "2700",
+    "htmlLen": 44308,
+    "cssLen": 93537
+  },
+  "laser-gum-recontouring": {
+    "kind": "treatment",
+    "title": "Laser Gum Recontouring in Kharadi, Pune | Halo32",
+    "description": "Fix a gummy or uneven smile with laser gum recontouring (gum contouring) in Kharadi, Pune. Digitally planned, usually no stitches, same-day recovery.",
+    "templateId": "2679",
+    "htmlLen": 42353,
+    "cssLen": 93392
+  },
+  "veneers-composite-ceramic": {
+    "kind": "treatment",
+    "title": "Veneers in Kharadi, Pune | Composite & Ceramic | Halo32",
+    "description": "Composite and ceramic veneers in Kharadi, Pune, planned with digital smile design and minimal enamel removal. Composite in one visit. Book at Halo32.",
+    "templateId": "2647",
+    "htmlLen": 43481,
+    "cssLen": 88912
+  },
+  "laser-teeth-whitening": {
+    "kind": "treatment",
+    "title": "Teeth Whitening in Kharadi, Pune | Laser Whitening | Halo32",
+    "description": "Laser teeth whitening in Kharadi, Pune, done in a single visit with professional-grade gel and full gum protection. Book your teeth whitening at Halo32.",
+    "templateId": "2633",
+    "htmlLen": 46263,
+    "cssLen": 95752
+  },
+  "digital-smile-design": {
+    "kind": "treatment",
+    "title": "Smile Makeover & Digital Smile Design in Kharadi | Halo32",
+    "description": "Plan your smile makeover with digital smile design in Kharadi, Pune. Dr. Saurabh Pawar uses photos and 3D scans so you see the result first. Book today.",
+    "templateId": "2615",
+    "htmlLen": 43472,
+    "cssLen": 93417
+  },
+  "smile-analysis": {
+    "kind": "treatment",
+    "title": "3D Smile Analysis in Kharadi, Pune | Halo32 Dentistry",
+    "description": "Radiation-free 3D smile analysis in Kharadi, Pune. A 10-minute scan maps your teeth, gums and bite to plan cosmetic treatment. Book at Halo32.",
+    "templateId": "2593",
+    "htmlLen": 42401,
+    "cssLen": 95536
+  },
+  "root-canal-treatment": {
+    "kind": "treatment",
+    "title": "Root Canal Treatment (RCT) in Kharadi, Pune | Halo32",
+    "description": "Microscope-assisted root canal treatment (RCT) in Kharadi, Pune with laser disinfection. Most cases finished in one visit. Book a consultation at Halo32.",
+    "templateId": "2568",
+    "htmlLen": 54685,
+    "cssLen": 99294
+  },
+  "wisdom-tooth-removal": {
+    "kind": "treatment",
+    "title": "Wisdom Tooth Extraction in Kharadi, Pune | Halo32 Dentistry",
+    "description": "Wisdom teeth removal in Kharadi, Pune using piezo bone-cutting that protects nerves and soft tissue. Most patients are back to normal in 2 to 3 days.",
+    "templateId": "2540",
+    "htmlLen": 45623,
+    "cssLen": 92701
+  },
+  "tooth-extraction": {
+    "kind": "treatment",
+    "title": "Tooth Extraction in Kharadi, Pune | Halo32 Dentistry",
+    "description": "Gentle tooth extraction in Kharadi, Pune with precise anaesthesia and a bone-preserving technique. Replacement options discussed first. Book at Halo32.",
+    "templateId": "2520",
+    "htmlLen": 43324,
+    "cssLen": 93192
+  },
+  "sealants-fluoride-treatment": {
+    "kind": "treatment",
+    "title": "Dental Sealants & Fluoride in Kharadi, Pune | Halo32",
+    "description": "Protect teeth from decay with sealants and fluoride in Kharadi, Pune. Quick, with no drilling or injections, ideal for kids and teens. Book at Halo32.",
+    "templateId": "2499",
+    "htmlLen": 41514,
+    "cssLen": 90775
+  },
+  "teeth-cleaning": {
+    "kind": "treatment",
+    "title": "Teeth Cleaning & Scaling in Kharadi, Pune | Halo32",
+    "description": "Professional teeth cleaning in Kharadi, Pune with gentle ultrasonic scaling and polishing to remove tartar and stains in one visit. Book at Halo32.",
+    "templateId": "2482",
+    "htmlLen": 45109,
+    "cssLen": 99128
+  },
+  "preventive-care-6-month-check-ups": {
+    "kind": "treatment",
+    "title": "Preventive Dental Care & Cleaning in Kharadi, Pune | Halo32",
+    "description": "Preventive dental care in Kharadi, Pune: a six-monthly exam, oral cancer screening, scaling and polishing, plus a personal care plan. Book at Halo32.",
+    "templateId": "2465",
+    "htmlLen": 42240,
+    "cssLen": 98850
+  },
+  "dental-x-rays": {
+    "kind": "treatment",
+    "title": "Dental X-Ray, OPG & CBCT in Kharadi, Pune | Halo32",
+    "description": "Low-radiation digital dental X-rays in Kharadi, Pune: RVG, OPG and 3D CBCT, explained on screen and taken only when needed. Book at Halo32.",
+    "templateId": "2448",
+    "htmlLen": 42494,
+    "cssLen": 98464
+  },
+  "emergency-dental-visits": {
+    "kind": "treatment",
+    "title": "Emergency Dentist in Kharadi, Pune | Halo32 Dentistry",
+    "description": "Toothache, broken tooth or swelling? Halo32 in Kharadi, Pune offers priority emergency appointments and same-day assessment. Call 095196 35751.",
+    "templateId": "2436",
+    "htmlLen": 42090,
+    "cssLen": 98602
+  },
+  "dental-check-up-consultation": {
+    "kind": "treatment",
+    "title": "Dental Check-up & Consultation in Kharadi, Pune | Halo32",
+    "description": "A complete dental check-up in Kharadi, Pune: teeth, gums, bite and oral cancer screening, with findings shown on screen. Book your visit at Halo32.",
+    "templateId": "2423",
+    "htmlLen": 42710,
+    "cssLen": 98503
+  },
+  "cast-partial-dentures": {
+    "kind": "treatment",
+    "title": "Cast Partial Dentures in Kharadi, Pune | Halo32",
+    "description": "Cast partial dentures in Kharadi, Pune with a slim cobalt-chrome frame for a secure, long-lasting fit. Trial-fitted before teeth are set. Book at Halo32.",
+    "templateId": "2122",
+    "htmlLen": 45403,
+    "cssLen": 96118
+  },
+  "removable-partial-dentures": {
+    "kind": "treatment",
+    "title": "Partial Dentures in Kharadi, Pune | Removable | Halo32",
+    "description": "Removable partial dentures in Kharadi, Pune, shade-matched to your teeth with discreet clasps and a trial fit first. Book a consultation at Halo32.",
+    "templateId": "2096",
+    "htmlLen": 44345,
+    "cssLen": 96627
+  },
+  "full-mouth-dentures": {
+    "kind": "treatment",
+    "title": "Dentures in Kharadi, Pune | Full Mouth Dentures | Halo32",
+    "description": "Custom full mouth dentures in Kharadi, Pune, designed around your face with a wax trial before the final set. Implant options discussed. Book at Halo32.",
+    "templateId": "2072",
+    "htmlLen": 42394,
+    "cssLen": 93248
+  },
+  "inlays-onlays-overlays": {
+    "kind": "treatment",
+    "title": "Inlays, Onlays & Overlays in Kharadi, Pune | Halo32",
+    "description": "Ceramic inlays, onlays and overlays in Kharadi, Pune that save more natural tooth than a crown. 3D scanned and fitted in two visits. Book at Halo32.",
+    "templateId": "2045",
+    "htmlLen": 43574,
+    "cssLen": 92458
+  },
+  "dental-bridges": {
+    "kind": "treatment",
+    "title": "Dental Bridges in Kharadi, Pune | All-Ceramic | Halo32",
+    "description": "All-ceramic dental bridges in Kharadi, Pune to replace missing teeth. 3D scanned, no impression trays, fitted in two visits. Book at Halo32 Dentistry.",
+    "templateId": "2027",
+    "htmlLen": 42822,
+    "cssLen": 93242
+  },
+  "dental-crowns": {
+    "kind": "treatment",
+    "title": "Dental Crowns in Kharadi, Pune | All-Ceramic | Halo32",
+    "description": "All-ceramic dental crowns in Kharadi, Pune, 3D scanned with no impression trays and no metal margins. Fitted in two visits. Book at Halo32.",
+    "templateId": "1880",
+    "htmlLen": 42815,
+    "cssLen": 93185
+  },
+  "dental-fillings": {
+    "kind": "treatment",
+    "title": "Dental Fillings in Kharadi, Pune | Tooth-Coloured | Halo32",
+    "description": "Tooth-coloured dental fillings in Kharadi, Pune, shade-matched composite done in one visit. No amalgam. Book an appointment at Halo32 Dentistry.",
+    "templateId": "1826",
+    "htmlLen": 45315,
+    "cssLen": 96002
+  },
+  "night-guard": {
+    "kind": "treatment",
+    "title": "Night Guard for Teeth Grinding in Kharadi, Pune | Halo32",
+    "description": "Custom night guard in Kharadi, Pune, made from a 3D scan of your bite to protect teeth from grinding and ease morning jaw pain. Book at Halo32.",
+    "templateId": "5151",
+    "htmlLen": 46293,
+    "cssLen": 93339
+  },
+  "clear-aligners-vs-braces-which-is-right-for-you": {
+    "kind": "post",
+    "title": "Clear Aligners vs Braces: Which Is Right for You? | Halo32",
+    "description": "Clear aligners or braces? Compare looks, comfort, food, cleaning and cost to see which suits your teeth and lifestyle. Advice from Halo32, Kharadi.",
+    "templateId": "5676",
+    "htmlLen": 23973,
+    "cssLen": 117223
+  },
+  "laser-teeth-whitening-how-it-works-and-how-long-results-last": {
+    "kind": "post",
+    "title": "Laser Teeth Whitening: How It Works & How Long It Lasts",
+    "description": "How laser teeth whitening works, how long results last (usually 1 to 3 years) and how to keep your smile bright. Advice from Halo32 Dentistry, Kharadi.",
+    "templateId": "5676",
+    "htmlLen": 22864,
+    "cssLen": 117223
+  },
+  "why-the-6-month-check-up-matters-more-than-you-think": {
+    "kind": "post",
+    "title": "Why the 6-Month Dental Check-Up Matters | Halo32",
+    "description": "Cavities and gum disease often cause no pain until late. Here&#039;s why a six-monthly check-up saves teeth and money. Advice from Halo32 Dentistry, Kharadi.",
+    "templateId": "5676",
+    "htmlLen": 22821,
+    "cssLen": 117223
+  }
+}

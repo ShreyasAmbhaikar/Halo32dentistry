@@ -1,0 +1,534 @@
+@layer theme, base, components, chrome, utilities;
+@import "tailwindcss";
+@import "../styles/elementor-core.css" layer(components);
+@import "../styles/header-footer.css" layer(components);
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-figtree), "Figtree", sans-serif;
+  }
+  body {
+    font-family: var(--font-figtree), "Figtree", sans-serif;
+    background-color: #dfd5c7;
+    color: #231f20;
+    overflow-x: clip;
+  }
+}
+
+/* =========================================================
+   Chrome & Site-Wide Layout Guarantees
+   ========================================================= */
+@layer chrome {
+  html,
+  body {
+    overflow-x: clip !important;
+    overflow-y: visible !important;
+  }
+
+  .site-main {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    position: relative;
+    z-index: 2;
+    background-color: #dfd5c7;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+    overflow: clip;
+  }
+
+  /* Header always sits cleanly above hero & GSAP pins */
+  header.elementor-838 {
+    position: relative;
+    z-index: 9999;
+  }
+
+  /* Footer: smooth bottom curtain-reveal behind <main> on desktop, normal flow on mobile/short viewports */
+  .h32-footer-shell {
+    position: relative;
+    z-index: 1;
+    background-color: #231f20;
+    margin-top: -40px;
+    padding-top: 40px;
+  }
+
+  @media (min-width: 1025px) and (min-height: 700px) {
+    .h32-footer-shell {
+      position: sticky;
+      bottom: 0;
+      z-index: 1;
+    }
+  }
+
+  .qrm-credit-link {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.25s ease, text-decoration-color 0.25s ease;
+  }
+
+  .qrm-credit-link:hover {
+    color: #c1ab8b !important;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  /* Prevent hero mask media overlay from intercepting header nav hovers/clicks at y=0 */
+  #hero-expand-media {
+    pointer-events: none;
+  }
+
+  /* Desktop SmartMenus multi-level dropdown reveal with hover bridges */
+  .elementor-nav-menu--main ul.sub-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 265px;
+    width: max-content;
+    z-index: 99999;
+    box-shadow: 0 18px 45px rgba(0, 0, 0, 0.22);
+  }
+
+  .elementor-nav-menu--main ul.sub-menu a.elementor-sub-item {
+    white-space: nowrap;
+    padding-right: 28px !important;
+  }
+
+  .elementor-nav-menu--main > ul > li.menu-item-has-children {
+    position: relative;
+  }
+
+  /* Invisible hover bridge between top nav item and dropdown so mouse never drops hover */
+  .elementor-nav-menu--main > ul > li.menu-item-has-children::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    height: 16px;
+    z-index: 99998;
+  }
+
+  .elementor-nav-menu--main:not(.force-close) > ul > li.menu-item-has-children:hover > ul.sub-menu,
+  .elementor-nav-menu--main:not(.force-close) > ul > li.menu-item-has-children:focus-within > ul.sub-menu,
+  .elementor-nav-menu--main:not(.force-close) > ul > li.menu-item-has-children.is-open > ul.sub-menu {
+    display: block;
+  }
+
+  .elementor-nav-menu--main ul.sub-menu li.menu-item-has-children {
+    position: relative;
+  }
+
+  /* Invisible horizontal hover bridge between category row and nested treatment flyout */
+  .elementor-nav-menu--main ul.sub-menu li.menu-item-has-children::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 100%;
+    width: 14px;
+    z-index: 99998;
+  }
+
+  .elementor-nav-menu--main ul.sub-menu ul.sub-menu {
+    top: 0;
+    left: 100%;
+    min-width: 320px;
+    width: max-content;
+  }
+
+  .elementor-nav-menu--main:not(.force-close) ul.sub-menu li.menu-item-has-children:hover > ul.sub-menu,
+  .elementor-nav-menu--main:not(.force-close) ul.sub-menu li.menu-item-has-children:focus-within > ul.sub-menu,
+  .elementor-nav-menu--main:not(.force-close) ul.sub-menu li.menu-item-has-children.is-open > ul.sub-menu {
+    display: block;
+  }
+
+  /* Force-closed state after selecting a dropdown link */
+  .elementor-nav-menu--main.force-close ul.sub-menu {
+    display: none !important;
+  }
+
+  /* Mobile / Tablet dropdown toggle */
+  .elementor-838 .elementor-menu-toggle {
+    cursor: pointer;
+  }
+
+  .elementor-838 .elementor-nav-menu--dropdown.elementor-nav-menu__container {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100vw;
+    z-index: 99998;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition: max-height 0.35s ease, opacity 0.25s ease;
+  }
+
+  .elementor-838 .elementor-menu-toggle.elementor-active + .elementor-nav-menu--dropdown.elementor-nav-menu__container {
+    max-height: 82vh;
+    overflow-y: auto;
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  .elementor-838 .elementor-nav-menu--dropdown ul.sub-menu {
+    display: none;
+    padding-left: 14px;
+  }
+
+  .elementor-838 .elementor-nav-menu--dropdown li.is-open > ul.sub-menu {
+    display: block;
+  }
+
+  .elementor-838 .elementor-nav-menu--dropdown li.is-open > a .sub-arrow svg {
+    transform: rotate(180deg);
+  }
+
+  .elementor-838 .sub-arrow svg {
+    transition: transform 0.2s ease;
+  }
+
+  /* Home Sticky Stacking Cards (exact Elementor sticky offsets on desktop) */
+  @media (min-width: 1025px) {
+    .elementor-2718 .elementor-element-fd84e4e,
+    .elementor-2718 .elementor-element-fd84e4e > .e-con-inner {
+      overflow: visible !important;
+      align-items: stretch !important;
+    }
+    .elementor-2718 .elementor-element-eb0ceec {
+      align-self: stretch !important;
+      overflow: visible !important;
+    }
+    .elementor-2718 .elementor-element-73d7603 {
+      position: sticky !important;
+      top: 70px !important;
+      align-self: flex-start !important;
+      height: auto !important;
+      flex-grow: 0 !important;
+    }
+    .elementor-2718 .elementor-element-6183e68 {
+      position: sticky;
+      top: 50px;
+      z-index: 1;
+    }
+    .elementor-2718 .elementor-element-fd1aab6 {
+      position: sticky;
+      top: 70px;
+      z-index: 2;
+    }
+    .elementor-2718 .elementor-element-54cbd87 {
+      position: sticky;
+      top: 90px;
+      z-index: 3;
+    }
+    .elementor-2718 .elementor-element-97c59d5 {
+      position: sticky;
+      top: 110px;
+      z-index: 4;
+    }
+    .elementor-2718 .elementor-element-0d5f6bd {
+      position: sticky;
+      top: 110px;
+      z-index: 5;
+    }
+  }
+
+  /* Clean warm fallback background for Google Maps iframe while loading */
+  .elementor-widget-google_maps iframe {
+    background-color: #e8e2d8;
+    border-radius: 24px;
+  }
+
+  /* =========================================================
+     Exact Frosted Glass Backdrop Blur (Dr. Saurabh Card, Testimonials, Header Pill)
+     Note: Standard backdrop-filter only so LightningCSS preserves it cleanly
+     ========================================================= */
+  .elementor-2718 .elementor-element.elementor-element-3254f38 {
+    background-color: rgba(35, 31, 32, 0.78) !important;
+    backdrop-filter: blur(16px) saturate(180%) !important;
+  }
+
+  .dental-glass-card {
+    background: linear-gradient(135deg, rgba(240, 234, 225, 0.34) 0%, rgba(223, 213, 199, 0.26) 100%) !important;
+    backdrop-filter: blur(20px) saturate(120%) !important;
+  }
+
+  .dental-rating-pill {
+    backdrop-filter: blur(12px) !important;
+  }
+
+  .elementor-838 .elementor-element.elementor-element-a2a9faa {
+    backdrop-filter: blur(16px) saturate(180%) !important;
+  }
+
+  /* Gallery hover zoom & smooth overlay fade-in */
+  .elementor-5715 .e-gallery-item {
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  .elementor-5715 .e-gallery-item .e-gallery-image {
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1), filter 0.5s ease !important;
+  }
+  .elementor-5715 .e-gallery-item:hover .e-gallery-image {
+    transform: scale(1.06);
+  }
+  .elementor-5715 .e-gallery-item .elementor-gallery-item__overlay {
+    opacity: 0;
+    background-color: rgba(35, 31, 32, 0.25);
+    transition: opacity 0.45s ease !important;
+  }
+  .elementor-5715 .e-gallery-item:hover .elementor-gallery-item__overlay {
+    opacity: 1;
+  }
+
+  /* Blog post hover zoom & card elevation */
+  .elementor-post__thumbnail {
+    overflow: hidden;
+  }
+  .elementor-post__thumbnail img {
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1) !important;
+  }
+  .elementor-post:hover .elementor-post__thumbnail img,
+  .elementor-post__card:hover .elementor-post__thumbnail img {
+    transform: scale(1.05);
+  }
+
+  /* =========================================================
+     Floating Call & WhatsApp Contact Buttons (.contact-buttons)
+     ========================================================= */
+  :root {
+    --cb-color: #d4a646;
+    --cb-color-dark: #b08a2e;
+    --cb-color-light: #ffe58a;
+    --cb-label-text: #8a6a1f;
+    --cb-gradient: linear-gradient(135deg, #b08a2e, #f2cf6e);
+    --cb-icon: #ffffff;
+    --cb-ring-speed: 12s;
+    --cb-size: 56px;
+    --cb-ring-gap: 6px;
+    --cb-ring-width: 2px;
+    --cb-gap: 22px;
+    --cb-offset: 24px;
+  }
+
+  .contact-buttons {
+    position: fixed;
+    right: var(--cb-offset);
+    bottom: var(--cb-offset);
+    z-index: 9990;
+    display: flex;
+    flex-direction: column;
+    gap: var(--cb-gap);
+  }
+
+  .cb-btn {
+    position: relative;
+    width: var(--cb-size);
+    height: var(--cb-size);
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    color: var(--cb-icon) !important;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .cb-face {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    background: var(--cb-gradient);
+    display: grid;
+    place-items: center;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .cb-face svg {
+    width: 26px;
+    height: 26px;
+    fill: #ffffff !important;
+    pointer-events: none;
+    transition: transform 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+
+  .cb-btn::before {
+    content: "";
+    position: absolute;
+    inset: calc(-1 * var(--cb-ring-gap));
+    border-radius: 50%;
+    border: 1px solid rgba(212, 166, 70, 0.35);
+    pointer-events: none;
+  }
+
+  .cb-ring {
+    position: absolute;
+    inset: calc(-1 * var(--cb-ring-gap) - (var(--cb-ring-width) - 1px) / 2);
+    border-radius: 50%;
+    background: conic-gradient(
+      from 0deg,
+      transparent 0deg,
+      transparent 200deg,
+      rgba(176, 138, 46, 0.35) 250deg,
+      var(--cb-color-dark) 290deg,
+      var(--cb-color) 325deg,
+      var(--cb-color-light) 355deg,
+      transparent 360deg
+    );
+    mask: radial-gradient(farthest-side, transparent calc(100% - var(--cb-ring-width)), #000 calc(100% - var(--cb-ring-width)));
+    animation: cb-spin var(--cb-ring-speed) linear infinite;
+    will-change: transform;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+  }
+
+  .cb-btn:nth-child(2) .cb-ring {
+    animation-delay: calc(var(--cb-ring-speed) / -2);
+  }
+
+  .cb-btn::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: 50%;
+    box-shadow: 0 0 0 calc(var(--cb-ring-gap) + 2px) rgba(212, 166, 70, 0.16), 0 10px 26px rgba(212, 166, 70, 0.5);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+  }
+
+  .cb-btn:hover .cb-face,
+  .cb-btn:focus-visible .cb-face {
+    transform: scale(1.08);
+  }
+
+  .cb-btn:hover .cb-face svg,
+  .cb-btn:focus-visible .cb-face svg {
+    transform: scale(1.18);
+  }
+
+  .cb-btn:hover::after,
+  .cb-btn:focus-visible::after {
+    opacity: 1;
+  }
+
+  .cb-label {
+    position: absolute;
+    right: calc(100% + 14px);
+    top: 50%;
+    transform: translateY(-50%) translateX(8px);
+    white-space: nowrap;
+    background: #ffffff;
+    color: var(--cb-label-text);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 6px 12px;
+    border-radius: 999px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+
+  .cb-btn:hover .cb-label,
+  .cb-btn:focus-visible .cb-label {
+    opacity: 1;
+    transform: translateY(-50%) translateX(0);
+  }
+
+  @keyframes cb-spin {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @media (min-width: 1025px) and (hover: hover) and (pointer: fine) {
+    .contact-buttons .cb-call {
+      display: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cb-ring {
+      animation: none;
+    }
+  }
+
+  /* Ensure parent section of Home Sticky Stacking Cards uses clip instead of hidden so position:sticky works */
+  .elementor-2718 .e-con.e-parent:has(.elementor-element-73d7603) {
+    overflow-x: clip;
+    overflow-y: visible;
+  }
+
+  /* Home Doctor Sticky Heading */
+  .elementor-2718 .elementor-element-120a3d8,
+  .elementor-2718 .elementor-element-f16c6e8 {
+    position: sticky;
+    top: 0;
+  }
+
+  /* Dental Tourism Sticky Stacking Cards (exact Elementor sticky offsets) */
+  .elementor-1931 .e-con.e-parent:has(.elementor-element-a587cbc) {
+    overflow-x: clip;
+    overflow-y: visible;
+  }
+  .elementor-1931 .elementor-element-a587cbc {
+    position: sticky;
+    top: 100px;
+    align-self: flex-start;
+    height: auto !important;
+    flex-grow: 0 !important;
+  }
+  @media (min-width: 768px) {
+    .elementor-1931 .elementor-element-35fa58a {
+      position: sticky;
+      top: 100px;
+      z-index: 1;
+    }
+    .elementor-1931 .elementor-element-b946529 {
+      position: sticky;
+      top: 110px;
+      z-index: 2;
+    }
+    .elementor-1931 .elementor-element-51162a1 {
+      position: sticky;
+      top: 120px;
+      z-index: 3;
+    }
+    .elementor-1931 .elementor-element-ea071b4 {
+      position: sticky;
+      top: 130px;
+      z-index: 4;
+    }
+    .elementor-1931 .elementor-element-7bd20a7 {
+      position: sticky;
+      top: 140px;
+      z-index: 5;
+    }
+  }
+}
+
+/* Booking Modal overlay transitions */
+@keyframes h32PopupIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.h32-booking-panel {
+  animation: h32PopupIn 0.28s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+img {
+  max-width: 100%;
+}
