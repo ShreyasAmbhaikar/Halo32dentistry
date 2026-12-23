@@ -19,8 +19,9 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
-# original downloaded reference site
+# original downloaded reference sites (keep local only, never push)
 Original Elementor site/
+Original Treatments pages/
 
 # env files
 .env*
